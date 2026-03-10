@@ -1,0 +1,8 @@
+.container {
+    border: 1px solid black;
+    background-color: #C6D4FF80;
+    width: 800px;
+}
+body {
+    background-image: url(https://cdn.pixabay.com/photo/2022/11/29/11/30/lake-7624330_1280.jpg);
+}
